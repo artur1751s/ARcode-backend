@@ -1,0 +1,49 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Dependencias y paquetes
+node_modules/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+vendor/
+target/
+bin/
+obj/
+target/
+
+# Builds, compilados y cobertura
+dist/
+build/
+out/
+coverage/
+*.class
+*.jar
+*.war
+*.egg-info/
+
+# Logs y archivos temporales
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+*.cache
+.DS_Store
+Thumbs.db
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.vs/
