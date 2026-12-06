@@ -2,3 +2,5 @@ target/
 .mvn/
 *.md
 .git
+.env
+.env.*
