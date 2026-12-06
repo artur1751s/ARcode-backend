@@ -16,7 +16,7 @@ El backend no lee el archivo `.env` por si solo:
 - Hosting (Render, Railway, etc.): carga cada variable en su panel de variables de entorno.
 
 Variables: `DB_URL` (o `DB_NAME`), `DB_USER`, `DB_PASSWORD`, `CORS_ORIGENES`,
-`COOKIE_SAMESITE`, `COOKIE_SECURE`, `SERVER_PORT` y `SPRING_JPA_SHOW_SQL`.
+`COOKIE_SAMESITE`, `COOKIE_SECURE`, `PORT` (la asigna el hosting; por defecto 8080) y `SPRING_JPA_SHOW_SQL`.
 
 ## Componentes principales
 
