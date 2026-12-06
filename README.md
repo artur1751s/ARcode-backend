@@ -9,6 +9,15 @@ La configuración de conexión está en `src/main/resources/application.properti
 - Usuario: root
 - Contraseña: vacía
 
+## Variables de entorno
+Copia `.env.example` como `.env` y completa los valores (el `.env` esta en `.gitignore`).
+El backend no lee el archivo `.env` por si solo:
+- Docker: `docker run --env-file .env -p 8080:8080 <imagen>`
+- Hosting (Render, Railway, etc.): carga cada variable en su panel de variables de entorno.
+
+Variables: `DB_URL` (o `DB_NAME`), `DB_USER`, `DB_PASSWORD`, `CORS_ORIGENES`,
+`COOKIE_SAMESITE`, `COOKIE_SECURE`, `SERVER_PORT` y `SPRING_JPA_SHOW_SQL`.
+
 ## Componentes principales
 
 ```
