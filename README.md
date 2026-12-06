@@ -11,7 +11,7 @@ La configuración de conexión está en `src/main/resources/application.properti
 
 ## Variables de entorno
 Copia `.env.example` como `.env` y completa los valores (el `.env` esta en `.gitignore`).
-El backend no lee el archivo `.env` por si solo:
+En local el backend carga el `.env` de la raiz automaticamente (`spring.config.import`). En otros entornos:
 - Docker: `docker run --env-file .env -p 8080:8080 <imagen>`
 - Hosting (Render, Railway, etc.): carga cada variable en su panel de variables de entorno.
 
