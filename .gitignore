@@ -47,3 +47,18 @@ Thumbs.db
 *.swp
 *.swo
 .vs/
+# Secretos y configuracion local (nunca subir)
+.env
+.env.*
+!.env.example
+
+# Compilacion de Maven
+target/
+
+# IDE y sistema
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store

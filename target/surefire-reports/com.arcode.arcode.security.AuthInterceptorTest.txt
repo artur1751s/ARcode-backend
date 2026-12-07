@@ -1,4 +1,0 @@
--------------------------------------------------------------------------------
-Test set: com.arcode.arcode.security.AuthInterceptorTest
--------------------------------------------------------------------------------
-Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.061 s -- in com.arcode.arcode.security.AuthInterceptorTest

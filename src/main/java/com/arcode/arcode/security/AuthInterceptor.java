@@ -42,14 +42,9 @@ public class AuthInterceptor implements HandlerInterceptor {
             sesion.invalidate();
         }
 
-        String ruta = request.getRequestURI().substring(request.getContextPath().length());
-
-        // Las peticiones de JavaScript reciben 401; las paginas van al login
-        if (ruta.startsWith("/api/") || ruta.startsWith("/main/module/") || ruta.startsWith("/main/dashboard/pedidos/")) {
-            response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
-        } else {
-            response.sendRedirect(request.getContextPath() + "/clientes/login");
-        }
+        // El backend es solo una API: cualquier peticion sin sesion recibe 401.
+        // Redirigir a /clientes/login causaba un bucle infinito, porque esa ruta tampoco existe aqui.
+        response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
 
         return false;
     }
